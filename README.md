@@ -187,26 +187,3 @@ If running in an Azure Web App or Azure Container App, all of these values can b
 
 See [deployment folder](./deploy) for deploying into Kubernetes with Helm or into Azure with Bicep and Container Apps.
 
-# 📆 Updates
-
-- Oct 2024 - Major package refresh & compatibility updates
-- Oct 2022 - Update App Insights, track custom events
-- Sept 2022 - Add Prometheus metrics
-- Aug 2022 - Switch to PKCE for auth & login flow
-- Nov 2021 - Replace DarkSky API with OpenWeather
-- Mar 2021 - Refresh packages and added make + bicep
-- Nov 2020 - Switched to MSAL-Node library for authentication
-- Oct 2020 - Added GitHub Actions pipelines and Bicep IaC
-- Jan 2020 - Added monitor page and API
-- Jun 2019 - Added Azure AD login and profile page, cleaned up Todo app MongoDB code
-- Apr 2019 - Updated to latest App Insights SDK package, and moved to Bootstrap 4
-- Dec 2018 - Modified weather to use client browser location, rather than use IP
-- Jul 2018 - Switched todo app over to MongoDB, fixed weather
-- Feb 2018 - Updated App Insights monitoring
-- Nov 2017 - Update to use Node 8.9
-- Oct 2017 - Updated App Insights, improved Dockerfile
-- Sept 2017 - Added weather page
-- Sept 2017 - Major revamp. Switched to EJS, added Bootstrap and App Insights
-- Aug 2017 - Minor changes and fixes for CRLF stuff
-- July 2017 - Updated Dockerfile to use super tiny Alpine Node 6 image
-- June 2017 - Moved repo to Github
